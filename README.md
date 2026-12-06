@@ -16,7 +16,6 @@ Environment and Climate Change Canada, and aviation forecasting.
 | [scorvec.github.io](https://github.com/scorvec/scorvec.github.io) | [scorvec.com](https://scorvec.com): live weather and climate diagnostics from open model data. ENSO, the MJO, the stratosphere, days 1–35 and seasonal forecasts, model verification. About 150 scheduled pipelines in GitHub Actions |
 | [quantmet-tools](https://github.com/scorvec/quantmet-tools) | `pip install quantmet-tools`: tested Python functions for atmospheric diagnostics, forecast verification (fair CRPS, Diebold–Mariano), moist thermodynamics and degree days. [Docs](https://scorvec.com/quantmet-tools/) |
 | [nwp_verification](https://github.com/scorvec/nwp_verification) | `mverify`: score GRIB, netCDF or Zarr forecasts against quality-controlled stations, radiosondes and precipitation analyses |
-| [midterms-2026](https://github.com/scorvec/midterms-2026) | A daily Monte Carlo forecast of the 2026 US House, Senate and governor races, scored after the election. Archived |
 
 #### Background
 
@@ -27,4 +26,5 @@ Environment and Climate Change Canada, and aviation forecasting.
 
 The site and its code are built with Claude, Anthropic's AI model, at my direction, so most of the commits in my
 contribution graph are Claude's, made under my account; [how it is made](https://scorvec.com/about.html).
+
 
