@@ -25,4 +25,6 @@ Environment and Climate Change Canada, and aviation forecasting.
 - Forecasting for electricity and natural gas trading, airline operations and airport forecasts
 - MMath, Applied Mathematics, University of Waterloo
 
-The site and its code are built with Claude, Anthropic's AI model, at my direction; [how it is made](https://scorvec.com/about.html).
+The site and its code are built with Claude, Anthropic's AI model, at my direction, so most of the commits in my
+contribution graph are Claude's, made under my account; [how it is made](https://scorvec.com/about.html).
+
