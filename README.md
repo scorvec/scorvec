@@ -17,13 +17,6 @@ Environment and Climate Change Canada, and aviation forecasting.
 | [quantmet-tools](https://github.com/scorvec/quantmet-tools) | `pip install quantmet-tools`: tested Python functions for atmospheric diagnostics, forecast verification (fair CRPS, Diebold–Mariano), moist thermodynamics and degree days. [Docs](https://scorvec.com/quantmet-tools/) |
 | [nwp_verification](https://github.com/scorvec/nwp_verification) | `mverify`: score GRIB, netCDF or Zarr forecasts against quality-controlled stations, radiosondes and precipitation analyses |
 
-#### Background
-
-- Led the 2019 upgrade of Canada's regional forecast system (RDPS) to the GEM5 model core
-- Co-author of five papers on model physics and tropical climate dynamics
-- Forecasting for electricity and natural gas trading, airline operations and airport forecasts
-- MMath, Applied Mathematics, University of Waterloo
-
 The site and its code are built with Claude, Anthropic's AI model, at my direction, so most of the commits in my
 contribution graph are Claude's, made under my account; [how it is made](https://scorvec.com/about.html).
 
